@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="Organizador de ROMs" width="160">
+</p>
+
 # Organizador de ROMs · iBied 🔥
 
 App para consolas Android que ordena las ROMs de tu carpeta de descargas en las subcarpetas de `Roms`.
