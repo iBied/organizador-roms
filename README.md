@@ -15,12 +15,18 @@ Primero escanea y te enseña la lista: **tú revisas y marcas** lo que quieres m
 
 **Juegos de PC:** detecta las carpetas completas de cada juego y las mueve (o descomprime) a `Roms/pc`.
 
-**Ports de Android:** los APK (y `xapk`, `apks`, `apkm`) van a `ports android`, siempre sin marcar para que decidas cuáles son juegos.
+**Ports de Android:** los APK de juegos (y `xapk`, `apks`, `apkm`) van a `ports android`, siempre sin marcar para que decidas. Si vienen en un comprimido (también `.rar` en varias partes) con sus datos, se descomprimen allí en su carpeta. Los APK que no son juegos no aparecen.
 
 **Switch:** los updates y DLC de Switch 1 van aparte, en `switch/updates-dlc`.
 
 **Crear carpetas:** crea la estructura de `Roms` en la memoria interna o en la microSD. Tú eliges en un menú qué consolas quieres.
 
+## Novedades de la v1.9
+- **Ports en comprimido:** un `.zip`, `.rar` o `.7z` (también en varias partes) con un APK y sus datos se descomprime en `ports android`, en su carpeta. Antes se movía sin descomprimir.
+- **Partes que faltan:** si falta una parte o alguna está a medio bajar, la app lo dice («falta juego.part3.rar») y no lo mueve.
+- **Juegos ya montados:** las carpetas con estructura de juego (`romfs`, `PS3_GAME`, `*_Data`…) se tratan enteras; ya no se sacan sus archivos sueltos.
+- **Menos falsos positivos:** ignora carpetas de otras apps en Descargas (como `DroidDeckPorts`) y los APK que no son juegos.
+- Arreglado descomprimir juegos en carpeta en Android 15 y 16.
 ## Novedades de la v1.8
 - **Reglas propias:** escribe en la app líneas del tipo `.xyz = pc` o `zelda = switch` y mandan sobre la detección automática (para archivos sueltos).
 - **«Qué ha hecho la app»:** botón *Registro* con tarjetas claras: qué se movió y adónde, y qué no y por qué. Se puede compartir si algo falla.
